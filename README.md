@@ -32,7 +32,7 @@ Standalone MIDI file player for Raspberry Pi Pico (RP2040). Plays Standard MIDI 
 **SD Card (SPI):** CS=GP5, MISO=GP4, SCK=GP6, MOSI=GP7
 **MIDI Output:** TX=GP0 (UART0)
 **MIDI Input:** RX=GP5 (UART1)
-**Buttons:** PLAY=GP19, STOP=GP17, OK=GP15, LEFT=GP16, RIGHT=GP20, MODE=GP24, PANIC=GP18
+**Buttons:** PLAY=GP19, STOP=GP17, OK=GP15, LEFT=GP16, RIGHT=GP20, MODE=GP14, PANIC=GP18
 
 ### MIDI Circuit (TRS Type A)
 
